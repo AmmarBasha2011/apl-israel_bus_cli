@@ -1,20 +1,20 @@
 {
-  "name": "israel_bus_cli",
-  "package": "israel-bus-cli",
-  "version": "1.0.0",
-  "title": "مكتبة israel_bus_cli — مكتبة israel_bus_cli للغة APL للغة APL",
-  "description": "مكتبة israel_bus_cli للغة APL. كلمات عربية للغة APL تلف حزمة israel_bus_cli.",
-  "entry": "israel_bus_cli_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "israel-bus-cli"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "israel_bus_cli"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-israel_bus_cli"
+ "name": "israel_bus_cli",
+ "package": "israel-bus-cli",
+ "version": "1.0.0",
+ "title": "مكتبة israel_bus_cli للغة APL",
+ "description": "مكتبة israel_bus_cli للغة APL. كلمات عربية للغة APL تلف حزمة israel_bus_cli.",
+ "entry": "israel_bus_cli_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "israel-bus-cli"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "israel_bus_cli"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-israel_bus_cli"
 }
